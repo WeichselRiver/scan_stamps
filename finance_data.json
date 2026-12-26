@@ -1,0 +1,23 @@
+{
+    "transactions": [
+        {
+            "date": "2026-01-25 16:33",
+            "amount": 3.0,
+            "description": "br\u00f6tchen",
+            "category": "Allgemein"
+        },
+        {
+            "date": "2026-01-25 16:38",
+            "amount": 4.0,
+            "description": "test",
+            "category": "Allgemein"
+        }
+    ],
+    "recurring": [
+        {
+            "amount": 500.0,
+            "description": "gehalt",
+            "period": "monatlich"
+        }
+    ]
+}
